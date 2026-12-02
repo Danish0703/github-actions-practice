@@ -8,16 +8,19 @@ jobs:
       - name: coding stage
         run: echo "coding is done"
   build:
+    needs: code
     runs-on: ubuntu-latest
     steps:
       - name: building stage
         run: echo "building is done"
   test:
+    needs: build
     runs-on: ubuntu-latest
     steps:
       - name: testing  stage
         run: echo "testing is done"
   deploy:
+    needs: [build,test]
     runs-on: ubuntu-latest
     steps:
       - name: deploy stage
