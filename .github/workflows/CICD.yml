@@ -1,0 +1,27 @@
+name: CICD
+on:
+  workflow_dispatch:
+jobs:
+  code:
+    runs-on: ubuntu-latest
+    steps:
+      - name: coding stage
+        run: echo"coding is done"
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: building stage
+        run: echo"building is done"
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: testing  stage
+        run: echo"testing is done"
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: deploy stage
+        run: echo"deployment is done"
+        
+      
+    
